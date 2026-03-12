@@ -1,0 +1,9 @@
+train_path: data/processed/train.csv
+val_path: data/processed/val.csv
+test_path: data/processed/test.csv
+output_dir: outputs/logs/sklearn_baseline
+text_column: text
+label_column: label
+max_features: 5000
+c: 1.0
+random_state: 42

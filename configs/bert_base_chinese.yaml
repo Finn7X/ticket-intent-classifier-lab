@@ -1,0 +1,14 @@
+model_name: bert-base-chinese
+train_path: data/processed/train.csv
+val_path: data/processed/val.csv
+test_path: data/processed/test.csv
+output_dir: outputs/checkpoints/bert_base_chinese
+text_column: text
+label_column: label
+max_length: 64
+batch_size: 16
+learning_rate: 2.0e-5
+epochs: 3
+weight_decay: 0.01
+warmup_ratio: 0.1
+seed: 42
